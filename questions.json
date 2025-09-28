@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What does CPU stand for?",
+    "choices": ["Central Processing Unit", "Computer Personal Unit", "Core Program Utility", "Central Peripheral Unit"],
+    "answer": "A"
+  },
+  {
+    "question": "Which HTTP status code means 'Not Found'?",
+    "choices": ["200", "301", "404", "500"],
+    "answer": "C"
+  },
+  {
+    "question": "Which data type is a list of key-value pairs in Python?",
+    "choices": ["list", "tuple", "set", "dict"],
+    "answer": "D"
+  },
+  {
+    "question": "What keyword defines a function in Python?",
+    "choices": ["fn", "function", "def", "lambda"],
+    "answer": "C"
+  },
+  {
+    "question": "Which symbol is used for comments in Python?",
+    "choices": ["//", "#", "<!-- -->", "--"],
+    "answer": "B"
+  }
+]
